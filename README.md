@@ -1,5 +1,5 @@
 # upenn-embedded.github.io
-404-Not-Found
+## ***404-Not-Found***
 
 # final-project-skeleton
 
@@ -15,7 +15,8 @@
 **GitHub Repository URL:**  
 [https://github.com/upenn-embedded/upenn-embedded.github.io.git](https://github.com/upenn-embedded/upenn-embedded.github.io.git)
 
-**GitHub Pages Website URL:** [for final submission]*
+**GitHub Pages Website URL:** 
+[https://upenn-embedded.github.io/](https://upenn-embedded.github.io/)
 
 ---
 
