@@ -13,7 +13,7 @@
 | Kefei Bao        | kefeib@seas.upenn.edu   |
 
 **GitHub Repository URL:**  
-[https://github.com/upenn-embedded/final-project-website-submission-f25-t31-f25-404-not-found.git](https://github.com/upenn-embedded/upenn-embedded.github.io.git)
+[https://github.com/upenn-embedded/upenn-embedded.github.io.git](https://github.com/upenn-embedded/upenn-embedded.github.io.git)
 
 **GitHub Pages Website URL:** [for final submission]*
 
@@ -51,9 +51,14 @@ This is drumming, redesigned for the modern world.
 
 ![block_diagram_final](/images/README/block_diagram_final.png)
 
-[Insert final project images here]
+**Devices**
 
-*Include photos of your device from a few angles. If you have a casework, show both the exterior and interior (where the good EE bits are!).*
+![speaker_box](/images/README/speaker_box.png) ![speaker_box_inside](/images/README/speaker_box_inside.png)\
+![wrist_strap](/images/README/wrist_strap.png) ![hoe](/images/README/shoe.png)
+
+**GUI**
+
+![alt text](/images/README/GUI.png)
 
 ---
 
