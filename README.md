@@ -53,12 +53,15 @@ This is drumming, redesigned for the modern world.
 
 **Devices**
 
-![speaker_box](/images/README/speaker_box.png) ![speaker_box_inside](/images/README/speaker_box_inside.png)\
-![wrist_strap](/images/README/wrist_strap.png) ![hoe](/images/README/shoe.png)
+![all](/images/README/all.jpg)
+![speaker_box](/images/README/speaker_box.png)
+![speaker_box_inside](/images/README/speaker_box_inside.png)
+![wrist_strap](/images/README/wrist_strap.png)
+![shoe](/images/README/shoe.png)
 
 **GUI**
 
-![alt text](/images/README/GUI.png)
+![GUI](/images/README/GUI.png)
 
 ---
 
