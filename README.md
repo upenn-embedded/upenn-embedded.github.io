@@ -13,7 +13,7 @@
 | Kefei Bao        | kefeib@seas.upenn.edu   |
 
 **GitHub Repository URL:**  
-[https://github.com/upenn-embedded/final-project-website-submission-f25-t31-f25-404-not-found.git](https://github.com/upenn-embedded/final-project-website-submission-f25-t31-f25-404-not-found.git)
+[https://github.com/upenn-embedded/final-project-website-submission-f25-t31-f25-404-not-found.git](https://github.com/upenn-embedded/upenn-embedded.github.io.git)
 
 **GitHub Pages Website URL:** [for final submission]*
 
